@@ -1,66 +1,84 @@
 {
- "updated": "2026-12-03T23:08:33.160Z",
+ "updated": "2026-12-04T12:21:50.449Z",
  "count": 15,
  "items": [
   {
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "date": "2026-12-03T22:59:14.000Z",
+   "title": "台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti",
+   "link": "https://www.ithome.com/1/037/265.htm",
+   "date": "2026-12-04T12:05:06.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "Reframing reality",
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "date": "2026-12-04T12:00:00.000Z",
    "source": "The Verge"
   },
   {
-   "title": "特斯拉为 HW3 车主开放 FSD 转移方案，购新车同步可享折扣",
-   "link": "https://www.ithome.com/1/036/684.htm",
-   "date": "2026-12-03T22:52:20.000Z",
+   "title": "深蓝航天雷霆 RS 发动机单机累计热试车突破 1300 秒，达真实飞行时长 7 倍",
+   "link": "https://www.ithome.com/1/037/264.htm",
+   "date": "2026-12-04T11:51:02.000Z",
    "source": "IT之家"
   },
   {
-   "title": "AMD 发布 Ryzen 5 7525U，将 Steam Deck APU 带到笔记本上",
-   "link": "https://www.ithome.com/1/036/683.htm",
-   "date": "2026-12-03T22:48:33.000Z",
+   "title": "马斯克谈特斯拉 Cybercab 推广难题：乘客会在无人车内做出“难以启齿的事”，且仍存监管限制",
+   "link": "https://www.ithome.com/1/037/263.htm",
+   "date": "2026-12-04T11:46:45.000Z",
    "source": "IT之家"
   },
   {
-   "title": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
-   "link": "https://www.ithome.com/1/036/682.htm",
-   "date": "2026-12-03T22:45:39.000Z",
-   "source": "IT之家"
+   "title": "Googlebooks now let you remap Caps Lock",
+   "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+   "date": "2026-12-04T11:02:49.000Z",
+   "source": "The Verge"
   },
   {
-   "title": "外媒估算《GTA6》收入已超50亿美元 PS5约占76.3%",
-   "link": "https://www.cnbeta.com.tw/articles/game/1589226.htm",
-   "date": "2026-12-03T22:41:57.000Z",
+   "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
+   "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+   "date": "2026-12-04T11:00:00.000Z",
+   "source": "Space.com"
+  },
+  {
+   "title": "1.1万多颗“星链”卫星 其中1000颗将离轨烧毁",
+   "link": "https://www.cnbeta.com.tw/articles/science/1589342.htm",
+   "date": "2026-12-04T10:27:51.000Z",
    "source": "cnBeta"
   },
   {
-   "title": "PlayStation迎来32周年 再获吉尼斯最畅销家用主机品牌认证",
-   "link": "https://www.cnbeta.com.tw/articles/game/1589224.htm",
-   "date": "2026-12-03T22:41:43.000Z",
+   "title": "输了就剃光头 马斯克为赢和博主的赌约本月开始交付Cybercab",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1589340.htm",
+   "date": "2026-12-04T10:27:14.000Z",
    "source": "cnBeta"
   },
   {
-   "title": "特斯拉与SpaceX合并谈判仍在推进 董事长称尚未达成协议",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1589222.htm",
-   "date": "2026-12-03T22:41:27.000Z",
+   "title": "比尔·盖茨致信美国国会：将应对AI列为最高优先事项",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1589338.htm",
+   "date": "2026-12-04T10:26:38.000Z",
    "source": "cnBeta"
+  },
+  {
+   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+   "date": "2026-12-04T05:05:00.000Z",
+   "source": "NASA"
+  },
+  {
+   "title": "Major Storm Soaks Southern California",
+   "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+   "date": "2026-12-04T05:01:00.000Z",
+   "source": "NASA"
+  },
+  {
+   "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+   "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+   "date": "2026-12-04T00:06:25.000Z",
+   "source": "The Verge"
   },
   {
    "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
    "link": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
    "date": "2026-12-03T22:00:00.000Z",
    "source": "Space.com"
-  },
-  {
-   "title": "9 big moments from Jensen Huang’s hearing",
-   "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-   "date": "2026-12-03T21:47:18.000Z",
-   "source": "The Verge"
-  },
-  {
-   "title": "Congress to Jensen: Seriously?",
-   "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-   "date": "2026-12-03T21:36:56.000Z",
-   "source": "The Verge"
   },
   {
    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
@@ -73,24 +91,6 @@
    "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
    "date": "2026-12-03T20:54:01.000Z",
    "source": "Space.com"
-  },
-  {
-   "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-   "date": "2026-12-03T20:00:00.000Z",
-   "source": "Space.com"
-  },
-  {
-   "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-   "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-   "date": "2026-12-03T19:27:00.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-   "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-   "date": "2026-12-03T18:00:00.000Z",
-   "source": "NASA"
   }
  ]
 }
