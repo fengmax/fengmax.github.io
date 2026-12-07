@@ -1,78 +1,84 @@
 {
- "updated": "2026-12-06T05:11:46.720Z",
+ "updated": "2026-12-07T05:36:29.736Z",
  "count": 15,
  "items": [
   {
-   "title": "影石推出 Insta360 双感遮光睡眠眼罩，84.5 元",
-   "link": "https://www.ithome.com/1/037/654.htm",
-   "date": "2026-12-06T04:42:50.000Z",
+   "title": "FBI警告：AI驱动的网络攻击加速蔓延 各组织须自动响应安全威胁",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1589616.htm",
+   "date": "2026-12-07T05:33:43.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "航嘉推出高能 G140 屏显桌面充电站：4C+2A+4AC，499 元",
+   "link": "https://www.ithome.com/1/037/944.htm",
+   "date": "2026-12-07T05:28:25.000Z",
    "source": "IT之家"
   },
   {
-   "title": "2026 年 EA 永久关停 15 款游戏，《圣歌》《真实赛车 3》等在列",
-   "link": "https://www.ithome.com/1/037/653.htm",
-   "date": "2026-12-06T04:40:18.000Z",
+   "title": "中国商飞：未来 20 年中国客机机队规模将达到 10306 架，中国有望成为全球最大的单一航空运输市场",
+   "link": "https://www.ithome.com/1/037/943.htm",
+   "date": "2026-12-07T05:22:58.000Z",
    "source": "IT之家"
   },
   {
-   "title": "非 \"PRO\" 版 AMD 锐龙 AI Max+ 495 处理器现身，铭凡 MS-S1 MAX 搭载",
-   "link": "https://www.ithome.com/1/037/651.htm",
-   "date": "2026-12-06T04:24:13.000Z",
+   "title": "中国商飞 2026 珠海航展再拿多个飞机大单：包含上百架 C919，以及 C909、C919 高原型等",
+   "link": "https://www.ithome.com/1/037/941.htm",
+   "date": "2026-12-07T05:13:52.000Z",
    "source": "IT之家"
   },
   {
-   "title": "Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥",
-   "link": "https://www.ithome.com/1/037/650.htm",
-   "date": "2026-12-06T04:16:42.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "彭博社称“目前尚未听说 TGA 2026 有令人震惊的重磅惊喜”，已知游戏内容多在意料之中",
-   "link": "https://www.ithome.com/1/037/648.htm",
-   "date": "2026-12-06T04:12:31.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
-   "link": "https://www.ithome.com/1/037/622.htm",
-   "date": "2026-12-06T03:59:52.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-   "date": "2026-12-06T02:37:57.000Z",
-   "source": "Space.com"
-  },
-  {
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-   "date": "2026-12-05T22:46:47.000Z",
+   "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+   "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+   "date": "2026-12-07T01:05:21.000Z",
    "source": "The Verge"
   },
   {
-   "title": "Yo, one of the most pointless apps ever, is back",
-   "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-   "date": "2026-12-05T20:55:57.000Z",
+   "title": "任天堂与索尼影视满意《塞尔达传说》电影 2027年4月上映",
+   "link": "https://www.cnbeta.com.tw/articles/movie/1589614.htm",
+   "date": "2026-12-06T23:02:18.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "Lucid Gravity单次充电行驶逾1000公里 刷新量产电动SUV续航纪录",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1589612.htm",
+   "date": "2026-12-06T22:55:50.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "date": "2026-12-06T19:11:59.000Z",
    "source": "The Verge"
   },
   {
-   "title": "Fortnite launches its ‘next era’ with a new way to play",
-   "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-   "date": "2026-12-05T20:33:04.000Z",
+   "title": "The uncredited father of the CD has died",
+   "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+   "date": "2026-12-06T18:25:27.000Z",
    "source": "The Verge"
   },
   {
-   "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
-   "date": "2026-12-05T15:50:33.000Z",
+   "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+   "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+   "date": "2026-12-06T15:00:00.000Z",
    "source": "Space.com"
   },
   {
-   "title": "Where do fast radio bursts come from?",
-   "link": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
-   "date": "2026-12-05T15:00:00.000Z",
+   "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+   "date": "2026-12-06T14:07:22.000Z",
    "source": "Space.com"
+  },
+  {
+   "title": "Do black holes destroy information?",
+   "link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+   "date": "2026-12-06T11:00:00.000Z",
+   "source": "Space.com"
+  },
+  {
+   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "date": "2026-12-06T05:05:00.000Z",
+   "source": "NASA"
   },
   {
    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
@@ -84,12 +90,6 @@
    "title": "Sols 5091-5096: The Little Camera That Could",
    "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
    "date": "2026-12-05T00:20:06.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "Artemis III Crew Inspects Orion",
-   "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-   "date": "2026-12-04T17:19:39.000Z",
    "source": "NASA"
   }
  ]
