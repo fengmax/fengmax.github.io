@@ -1,95 +1,95 @@
 {
- "updated": "2026-12-10T12:24:17.949Z",
+ "updated": "2026-12-11T13:04:36.440Z",
  "count": 15,
  "items": [
   {
-   "title": "传英伟达复产RTX 3070 Ti 预计最快本月底开始出货",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1590236.htm",
-   "date": "2026-12-10T12:11:22.000Z",
-   "source": "cnBeta"
-  },
-  {
-   "title": "百度上市以来首次现金分红：总额约1.5亿美元 每股ADS派0.44美元",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1590234.htm",
-   "date": "2026-12-10T12:10:26.000Z",
-   "source": "cnBeta"
-  },
-  {
-   "title": "亚马逊明年起为Alexa智能体推出多款AI硬件设备",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1590232.htm",
-   "date": "2026-12-10T12:10:01.000Z",
-   "source": "cnBeta"
-  },
-  {
-   "title": "小米手环 11 原神定制版发布：「魈」印象配色，礼盒定价 499 元",
-   "link": "https://www.ithome.com/1/040/116.htm",
-   "date": "2026-12-10T12:01:06.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "How do you capture a data center?",
-   "link": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
-   "date": "2026-12-10T12:00:00.000Z",
-   "source": "The Verge"
-  },
-  {
-   "title": "2799 元小米 AI 眼镜 Pro 发布：1/2.75″大底传感器、支持 4K 全场景录制",
-   "link": "https://www.ithome.com/1/040/115.htm",
-   "date": "2026-12-10T11:52:49.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "苹果发布最后通牒：证书颁发机构需在 2027 年 3 月 15 日前抛弃 P-256 密钥",
-   "link": "https://www.ithome.com/1/040/114.htm",
-   "date": "2026-12-10T11:48:09.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours",
-   "link": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
-   "date": "2026-12-10T11:00:00.000Z",
+   "title": "Wow! Japanese space-junk probe gets within 50 feet of discarded rocket body (video)",
+   "link": "https://www.space.com/space-exploration/satellites/wow-japanese-space-junk-probe-gets-within-50-feet-of-discarded-rocket-body-video",
+   "date": "2026-12-11T13:00:00.000Z",
    "source": "Space.com"
   },
   {
-   "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-   "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-   "date": "2026-12-10T10:00:00.000Z",
+   "title": "Meta’s Muse Charm is a little too cute",
+   "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+   "date": "2026-12-11T13:00:00.000Z",
    "source": "The Verge"
   },
   {
-   "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-   "date": "2026-12-10T05:05:00.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "A Wet Turnaround for the Four Corners",
-   "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-   "date": "2026-12-10T05:01:00.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-   "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-   "date": "2026-12-10T05:00:00.000Z",
+   "title": "Elizabeth Warren is sharpening her knives for AI industry",
+   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "date": "2026-12-11T13:00:00.000Z",
    "source": "The Verge"
   },
   {
-   "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-   "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-   "date": "2026-12-09T23:16:19.000Z",
+   "title": "Ballistic Flight Equations",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ballistic-flight-equations/",
+   "date": "2026-12-11T12:51:04.000Z",
    "source": "NASA"
   },
   {
-   "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
-   "link": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
-   "date": "2026-12-09T22:37:30.000Z",
+   "title": "Flight Equations with Drag",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flight-equations-with-drag/",
+   "date": "2026-12-11T12:50:46.000Z",
+   "source": "NASA"
+  },
+  {
+   "title": "“Bending” a Soccer Ball",
+   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bending-a-soccer-ball/",
+   "date": "2026-12-11T12:50:25.000Z",
+   "source": "NASA"
+  },
+  {
+   "title": "雷鸟创新：很高兴看到英雄联盟 BLG 战队夺冠，感谢大家对“不夺冠全退款”活动的支持",
+   "link": "https://www.ithome.com/1/040/745.htm",
+   "date": "2026-12-11T12:29:27.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "任天堂推出《黄昏血族》限定版 Switch 2，2027 年 3 月 18 日发售",
+   "link": "https://www.ithome.com/1/040/744.htm",
+   "date": "2026-12-11T12:28:56.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "雷鸟发布全新光学镜片品牌 RayNeo LENS，面向所有 AR 眼镜开放配镜",
+   "link": "https://www.ithome.com/1/040/743.htm",
+   "date": "2026-12-11T12:20:17.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "芬兰ICEYE联手诺基亚造\"欧洲版星链\" 首批卫星拟2028年发射",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1590398.htm",
+   "date": "2026-12-11T12:08:32.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "英伟达转向芯片租赁模式 有望缓解新云厂商信贷危机",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1590396.htm",
+   "date": "2026-12-11T12:07:52.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "比尔·盖茨：随着AI普及 网络攻击将“每周发生”",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1590394.htm",
+   "date": "2026-12-11T12:07:39.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "2026 was a year for the film nerds",
+   "link": "https://www.theverge.com/entertainment/1048359/film-2026",
+   "date": "2026-12-11T12:00:00.000Z",
+   "source": "The Verge"
+  },
+  {
+   "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
+   "link": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+   "date": "2026-12-11T11:00:00.000Z",
    "source": "Space.com"
   },
   {
-   "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026",
-   "date": "2026-12-09T21:03:22.000Z",
+   "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
+   "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
+   "date": "2026-12-10T22:34:43.000Z",
    "source": "Space.com"
   }
  ]
