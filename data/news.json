@@ -1,66 +1,84 @@
 {
- "updated": "2026-12-12T13:13:25.555Z",
+ "updated": "2026-12-13T11:04:52.253Z",
  "count": 15,
  "items": [
   {
-   "title": "光荣特库摩宣布《三国志 15》全力开发中，将带来前所未见的进化",
-   "link": "https://www.ithome.com/1/041/043.htm",
-   "date": "2026-12-12T13:08:27.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
-   "link": "https://www.ithome.com/1/041/042.htm",
-   "date": "2026-12-12T13:07:08.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映",
-   "link": "https://www.ithome.com/1/041/041.htm",
-   "date": "2026-12-12T13:01:06.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
-   "link": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
-   "date": "2026-12-12T13:00:00.000Z",
+   "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+   "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+   "date": "2026-12-13T11:00:00.000Z",
    "source": "Space.com"
   },
   {
-   "title": "Time to get back into Fortnite",
-   "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-   "date": "2026-12-12T13:00:00.000Z",
+   "title": "消息称华为 Pura X Max 阔折叠手机销量突破 130 万台，定价 10,999 元起",
+   "link": "https://www.ithome.com/1/041/229.htm",
+   "date": "2026-12-13T10:50:22.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "消息称小米 18 Fold 中折叠手机销量约 13.05 万台",
+   "link": "https://www.ithome.com/1/041/228.htm",
+   "date": "2026-12-13T10:49:02.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "日本一证书颁发机构序列号生成机制存在缺陷，约 14.3 万张证书将被撤销",
+   "link": "https://www.ithome.com/1/041/227.htm",
+   "date": "2026-12-13T10:47:44.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "买齐苹果2026年新品有多贵？全选入门款也要49万元",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1590602.htm",
+   "date": "2026-12-13T10:04:57.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "LG在CES 2027上让机器人脸不再\"恐怖\"",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1590600.htm",
+   "date": "2026-12-13T08:42:10.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "GPT-6.3 Astra仅用12小时打造《赛博朋克》风格游戏",
+   "link": "https://www.cnbeta.com.tw/articles/game/1590598.htm",
+   "date": "2026-12-13T08:37:30.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+   "date": "2026-12-13T05:05:00.000Z",
+   "source": "NASA"
+  },
+  {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "date": "2026-12-12T19:13:02.000Z",
    "source": "The Verge"
   },
   {
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "date": "2026-12-12T12:00:00.000Z",
+   "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+   "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+   "date": "2026-12-12T18:00:00.000Z",
    "source": "The Verge"
   },
   {
-   "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
-   "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
-   "date": "2026-12-12T11:00:00.000Z",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "date": "2026-12-12T17:24:57.000Z",
+   "source": "The Verge"
+  },
+  {
+   "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+   "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+   "date": "2026-12-12T15:00:00.000Z",
    "source": "Space.com"
   },
   {
-   "title": "前高管公开批评微软在开放权重AI问题上故技重施",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1590514.htm",
-   "date": "2026-12-12T09:49:45.000Z",
-   "source": "cnBeta"
-  },
-  {
-   "title": "三星或提高Exynos芯片使用比例 以应对高通与联发科涨价",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1590512.htm",
-   "date": "2026-12-12T09:16:34.000Z",
-   "source": "cnBeta"
-  },
-  {
-   "title": "微软回应开发者抵制XGP与Xbox 称严肃对待人权",
-   "link": "https://www.cnbeta.com.tw/articles/game/1590510.htm",
-   "date": "2026-12-12T08:06:12.000Z",
-   "source": "cnBeta"
+   "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
+   "date": "2026-12-12T14:28:24.000Z",
+   "source": "Space.com"
   },
   {
    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
@@ -69,27 +87,9 @@
    "source": "NASA"
   },
   {
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "date": "2026-12-11T23:13:05.000Z",
-   "source": "The Verge"
-  },
-  {
-   "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
-   "date": "2026-12-11T21:01:24.000Z",
-   "source": "Space.com"
-  },
-  {
    "title": "Historical Wind Tunnel Gallery",
    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
    "date": "2026-12-11T19:22:28.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "Basic Object Motion",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-   "date": "2026-12-11T17:05:34.000Z",
    "source": "NASA"
   }
  ]
