@@ -1,95 +1,95 @@
 {
- "updated": "2026-12-19T03:26:09.762Z",
+ "updated": "2026-12-20T03:05:52.320Z",
  "count": 15,
  "items": [
   {
-   "title": "消息称“虚假招聘面试”成黑客新型攻击手段，近期已致多家企业出现重大网络安全事故",
-   "link": "https://www.ithome.com/1/044/404.htm",
-   "date": "2026-12-19T02:51:28.000Z",
+   "title": "国家安全部披露正牌官网也会藏“毒”，汇丰银行、宜家等 178 个机构官网被攻击者注入恶意代码",
+   "link": "https://www.ithome.com/1/044/682.htm",
+   "date": "2026-12-20T02:33:33.000Z",
    "source": "IT之家"
   },
   {
-   "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
-   "link": "https://www.ithome.com/1/044/403.htm",
-   "date": "2026-12-19T02:51:04.000Z",
+   "title": "继黎曼猜想之后，OpenAI 称又攻克一道“千禧年大奖难题”",
+   "link": "https://www.ithome.com/1/044/681.htm",
+   "date": "2026-12-20T02:25:53.000Z",
    "source": "IT之家"
   },
   {
-   "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”",
-   "link": "https://www.ithome.com/1/044/402.htm",
-   "date": "2026-12-19T02:48:12.000Z",
+   "title": "特朗普说芯片不卖中国很荒唐",
+   "link": "https://www.ithome.com/1/044/680.htm",
+   "date": "2026-12-20T02:25:41.000Z",
    "source": "IT之家"
   },
   {
-   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-   "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-   "date": "2026-12-18T23:47:42.000Z",
+   "title": "Anthropic限制Claude参与大模型研究 引发部分科技界人士质疑",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1591602.htm",
+   "date": "2026-12-19T23:37:52.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "FAA吹哨人称AI系统仓促上线令空管员“困惑又沮丧”",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1591600.htm",
+   "date": "2026-12-19T20:44:29.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "Anthropic推出类Rust语言Rattle 把形式化验证嵌入构建流程",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1591598.htm",
+   "date": "2026-12-19T18:24:45.000Z",
+   "source": "cnBeta"
+  },
+  {
+   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+   "date": "2026-12-19T18:00:00.000Z",
    "source": "The Verge"
   },
   {
-   "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频 新增普通话音色",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1591492.htm",
-   "date": "2026-12-18T23:28:08.000Z",
-   "source": "cnBeta"
+   "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+   "date": "2026-12-19T17:45:09.000Z",
+   "source": "Space.com"
   },
   {
-   "title": "Anthropic股价大涨13%连续六日走高 即将纳入纳斯达克100指数",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1591490.htm",
-   "date": "2026-12-18T23:27:42.000Z",
-   "source": "cnBeta"
+   "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+   "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+   "date": "2026-12-19T15:41:30.000Z",
+   "source": "Space.com"
   },
   {
-   "title": "微软将后量子加密防御目标提前至2027年底",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1591488.htm",
-   "date": "2026-12-18T23:27:33.000Z",
-   "source": "cnBeta"
+   "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+   "date": "2026-12-19T15:07:51.000Z",
+   "source": "Space.com"
+  },
+  {
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+   "date": "2026-12-19T15:00:00.000Z",
+   "source": "The Verge"
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "date": "2026-12-19T15:00:00.000Z",
+   "source": "The Verge"
+  },
+  {
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "date": "2026-12-19T05:05:00.000Z",
+   "source": "NASA"
+  },
+  {
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "date": "2026-12-19T03:21:02.000Z",
+   "source": "NASA"
   },
   {
    "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
    "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
    "date": "2026-12-18T23:22:21.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "date": "2026-12-18T23:04:08.000Z",
-   "source": "The Verge"
-  },
-  {
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "date": "2026-12-18T22:37:33.000Z",
-   "source": "The Verge"
-  },
-  {
-   "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
-   "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-   "date": "2026-12-18T22:00:00.000Z",
-   "source": "Space.com"
-  },
-  {
-   "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-   "date": "2026-12-18T21:02:34.000Z",
-   "source": "Space.com"
-  },
-  {
-   "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
-   "link": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
-   "date": "2026-12-18T21:00:00.000Z",
-   "source": "Space.com"
-  },
-  {
-   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "date": "2026-12-18T20:21:49.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA Takes Quantum Communications to Skies",
-   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-   "date": "2026-12-18T19:22:10.000Z",
    "source": "NASA"
   }
  ]
