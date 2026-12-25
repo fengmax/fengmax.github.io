@@ -1,96 +1,96 @@
 {
- "updated": "2026-12-24T04:26:22.932Z",
+ "updated": "2026-12-25T04:05:13.858Z",
  "count": 15,
  "items": [
   {
-   "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
-   "link": "https://www.ithome.com/1/046/795.htm",
-   "date": "2026-12-24T04:14:28.000Z",
+   "title": "罗技回应 macOS 27.3 版 Logi Options+ 弹窗：不读取个人数据，高级功能仍需授权",
+   "link": "https://www.ithome.com/1/047/368.htm",
+   "date": "2026-12-25T03:34:07.000Z",
    "source": "IT之家"
   },
   {
-   "title": "高仿 Win11 桌面环境 Atmos 登场：体积缩小 85%、内存占用暴降 65%",
-   "link": "https://www.ithome.com/1/046/794.htm",
-   "date": "2026-12-24T04:11:14.000Z",
+   "title": "国家计算机病毒应急处理中心：成功捕获可利用微软.NET Framework 远程代码漏洞传播的蠕虫病毒",
+   "link": "https://www.ithome.com/1/047/345.htm",
+   "date": "2026-12-25T03:26:13.000Z",
    "source": "IT之家"
   },
   {
-   "title": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”",
-   "link": "https://www.ithome.com/1/046/788.htm",
-   "date": "2026-12-24T04:06:35.000Z",
+   "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存",
+   "link": "https://www.ithome.com/1/047/337.htm",
+   "date": "2026-12-25T03:21:22.000Z",
    "source": "IT之家"
   },
   {
-   "title": "Epic预计2027年游戏业裁员将集中在未及时采用生成式AI的团队",
-   "link": "https://www.cnbeta.com.tw/articles/game/1592354.htm",
-   "date": "2026-12-23T23:13:04.000Z",
+   "title": "马斯克宣布Grok 4.8改用1.8万亿参数循环模型 3.6万亿参数模型已启动训练",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1592524.htm",
+   "date": "2026-12-24T23:09:50.000Z",
    "source": "cnBeta"
   },
   {
-   "title": "腾讯QClaw今日停运 数据备份仅剩3个月",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1592352.htm",
-   "date": "2026-12-23T23:12:39.000Z",
+   "title": "美议员要求调查乌克兰星链限速事件 马斯克斥其“叛徒”",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1592522.htm",
+   "date": "2026-12-24T23:09:30.000Z",
    "source": "cnBeta"
   },
   {
-   "title": "代码从编写到审批都交给AI？Claude Code之父晒最新工作流",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1592350.htm",
-   "date": "2026-12-23T23:12:11.000Z",
+   "title": "马斯克再赞中国太阳能：新增能源主要来自太阳能 煤电占比已降至50%以下",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1592520.htm",
+   "date": "2026-12-24T23:09:10.000Z",
    "source": "cnBeta"
+  },
+  {
+   "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+   "link": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+   "date": "2026-12-24T19:08:06.000Z",
+   "source": "Space.com"
+  },
+  {
+   "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
+   "link": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+   "date": "2026-12-24T19:00:00.000Z",
+   "source": "Space.com"
+  },
+  {
+   "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+   "link": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+   "date": "2026-12-24T18:00:00.000Z",
+   "source": "Space.com"
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "date": "2026-12-24T18:00:00.000Z",
+   "source": "The Verge"
+  },
+  {
+   "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+   "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+   "date": "2026-12-24T15:30:00.000Z",
+   "source": "The Verge"
+  },
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "date": "2026-12-24T13:08:03.000Z",
+   "source": "The Verge"
+  },
+  {
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "date": "2026-12-24T10:00:00.000Z",
+   "source": "NASA"
+  },
+  {
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "date": "2026-12-24T05:05:00.000Z",
+   "source": "NASA"
   },
   {
    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
    "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
    "date": "2026-12-23T22:42:08.000Z",
    "source": "NASA"
-  },
-  {
-   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-   "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-   "date": "2026-12-23T21:40:44.000Z",
-   "source": "The Verge"
-  },
-  {
-   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-   "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-   "date": "2026-12-23T21:09:22.000Z",
-   "source": "The Verge"
-  },
-  {
-   "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
-   "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
-   "date": "2026-12-23T19:00:00.000Z",
-   "source": "Space.com"
-  },
-  {
-   "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-   "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-   "date": "2026-12-23T18:47:35.000Z",
-   "source": "The Verge"
-  },
-  {
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "date": "2026-12-23T17:00:09.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
-   "link": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
-   "date": "2026-12-23T16:25:26.000Z",
-   "source": "Space.com"
-  },
-  {
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "date": "2026-12-23T16:02:41.000Z",
-   "source": "NASA"
-  },
-  {
-   "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-   "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-   "date": "2026-12-23T16:00:00.000Z",
-   "source": "Space.com"
   }
  ]
 }
