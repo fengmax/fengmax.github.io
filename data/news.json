@@ -1,96 +1,96 @@
 {
- "updated": "2026-12-29T05:30:11.825Z",
+ "updated": "2026-12-30T04:28:24.716Z",
  "count": 15,
  "items": [
   {
-   "title": "摩尔线程 MTT S180 全功能显卡实物展出：约三槽宽度，4 路显示输出",
-   "link": "https://www.ithome.com/1/049/012.htm",
-   "date": "2026-12-29T05:02:15.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "华为 nova 17 手机开启预订：4 种配色，可选 12GB 内存 +256GB 或 512GB 存储",
-   "link": "https://www.ithome.com/1/049/010.htm",
-   "date": "2026-12-29T04:39:48.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "腾讯 AI 原生语音助手 Chatterfly 鸿蒙版上线，登陆华为应用市场",
-   "link": "https://www.ithome.com/1/049/009.htm",
-   "date": "2026-12-29T04:32:02.000Z",
-   "source": "IT之家"
-  },
-  {
-   "title": "英国前内阁大臣用AI开发“末日App” 帮家庭储备应急物资",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1593086.htm",
-   "date": "2026-12-29T03:53:56.000Z",
+   "title": "185项扫描、三大系统、全程不告知 Anthropic在Claude桌面端“偷看”了什么",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1593228.htm",
+   "date": "2026-12-30T04:24:29.000Z",
    "source": "cnBeta"
   },
   {
-   "title": "传西山居开启较大幅度裁员 CEO郭炜炜此前已离职",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1593084.htm",
-   "date": "2026-12-29T03:52:20.000Z",
+   "title": "微信iOS版灰度测试聊天记录云端备份",
+   "link": "https://www.cnbeta.com.tw/articles/tech/1593226.htm",
+   "date": "2026-12-30T04:22:12.000Z",
    "source": "cnBeta"
   },
   {
-   "title": "Google工程师用Rust重写Chrome标签页、地址栏与工具栏",
-   "link": "https://www.cnbeta.com.tw/articles/tech/1593082.htm",
-   "date": "2026-12-29T03:50:12.000Z",
+   "title": "《愤怒的小鸟：经典归来》今日正式公测",
+   "link": "https://www.cnbeta.com.tw/articles/game/1593224.htm",
+   "date": "2026-12-30T04:21:07.000Z",
    "source": "cnBeta"
   },
   {
-   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "date": "2026-12-28T20:58:44.000Z",
-   "source": "NASA"
+   "title": "《明日方舟：终末地》联动水月雨，合作款耳夹式耳机公布",
+   "link": "https://www.ithome.com/1/049/654.htm",
+   "date": "2026-12-30T04:12:03.000Z",
+   "source": "IT之家"
   },
   {
-   "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-   "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-   "date": "2026-12-28T17:16:06.000Z",
+   "title": "iQOO 16R 手机开启预约，预计搭载 6.59 英寸 185Hz 中屏、9100mAh 超大电池",
+   "link": "https://www.ithome.com/1/049/653.htm",
+   "date": "2026-12-30T04:10:33.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "澜起成功量产两款客户端内存模组 PMIC 产品，分别面向 LPCAMM 与传统形态",
+   "link": "https://www.ithome.com/1/049/652.htm",
+   "date": "2026-12-30T04:03:24.000Z",
+   "source": "IT之家"
+  },
+  {
+   "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+   "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+   "date": "2026-12-29T23:24:45.000Z",
    "source": "The Verge"
   },
   {
-   "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-   "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-   "date": "2026-12-28T15:46:39.000Z",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "date": "2026-12-29T22:44:41.000Z",
    "source": "The Verge"
   },
   {
-   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-   "date": "2026-12-28T15:25:51.000Z",
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "date": "2026-12-29T21:05:59.000Z",
    "source": "NASA"
   },
   {
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "date": "2026-12-28T15:13:10.000Z",
+   "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
+   "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
+   "date": "2026-12-29T20:11:35.000Z",
+   "source": "Space.com"
+  },
+  {
+   "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+   "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+   "date": "2026-12-29T16:30:00.000Z",
    "source": "The Verge"
   },
   {
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "date": "2026-12-28T15:13:01.000Z",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "date": "2026-12-29T15:23:02.000Z",
    "source": "NASA"
   },
   {
-   "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
-   "link": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
-   "date": "2026-12-28T14:22:49.000Z",
+   "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+   "link": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+   "date": "2026-12-29T14:47:07.000Z",
    "source": "Space.com"
   },
   {
-   "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
-   "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
-   "date": "2026-12-28T14:00:00.000Z",
+   "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
+   "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
+   "date": "2026-12-29T14:00:00.000Z",
    "source": "Space.com"
   },
   {
-   "title": "AI agents helped researchers beat human competitors in top cosmology contest",
-   "link": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
-   "date": "2026-12-28T13:00:00.000Z",
-   "source": "Space.com"
+   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "date": "2026-12-29T05:05:00.000Z",
+   "source": "NASA"
   }
  ]
 }
